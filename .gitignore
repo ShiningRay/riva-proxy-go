@@ -94,7 +94,7 @@ config.local.json
 *.local.conf
 
 # Docker
-.dockerignore
+# .dockerignore
 
 # Kubernetes
 *.kubeconfig
